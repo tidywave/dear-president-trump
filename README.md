@@ -13,12 +13,9 @@ Finally, I want you to know that you are loved. To take the word straight out of
 I have sincere hope that you can find healthy ways to reflect on who has hurt you in the past and offer them forgiveness. That’s the easiest way to stop them from controlling you.
 
 Not all people are as generous as I. they demand answers and rightfully so. Here are a few questions you can answer the public to start making things right again:
-- Did you know that the world is dying, and as of today it might already be too late? The diagnosis is grim but hopefully not terminal. Please talk to your friendz at oil companies to understand why they have begun divesting themselves of their main historical profit vehicle.
+- Did you know that the world is dying, and as of today it might already be too late? The diagnosis is grim but hopefully not terminal. Please talk to your friends at oil companies to understand why they have begun divesting themselves of their main historical profit vehicle.
 - Have you paid your judgments and debts? This is easy leverage people can use to manipulate you and form followings against you (and therefore America).
 - Can you try honesty and integrity more often? This starts and ends with your self.
 
 Best,
 Tidy Wave
-
-
-
